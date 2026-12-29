@@ -1,0 +1,12 @@
+menuconfig APP_DEBUG_ENABLE
+    bool "Enable receiver CDC debug log output"
+    default y
+    help
+        DEBUG 构建把 ESP_LOGx 重定向到固定存在的 CDC ACM 串口。Release 保留 CDC 维护命令和响应，但不发送调试日志。
+
+config APP_POC_DIAG
+    bool "POC-7/POC-8 diagnostic probe commands (diagnostic builds only)"
+    default n
+    help
+        Enables temporary peer-swap/probe commands for protocol POC-7/POC-8
+        real-board characterization. Never enable in production firmware.

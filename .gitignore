@@ -1,0 +1,42 @@
+# ESP-IDF and other build outputs
+build*/
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+
+# Temporary files, diagnostics, firmware evidence, and archives
+tmp*/
+tmp*
+*.log
+*.wav
+*.zip
+
+# NVS and partition backups
+*.nvs
+nvs*.bak
+nvs*.backup
+nvs*.dat
+partition*.bak
+partition*.backup
+
+# Language and tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.vs/
+.idea/
+
+# Desktop metadata
+.DS_Store
+Thumbs.db

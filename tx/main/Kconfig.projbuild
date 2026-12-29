@@ -1,0 +1,11 @@
+menu "TX POC Diagnostics"
+
+config APP_POC_DIAG
+    bool "POC-7/POC-8 diagnostic probe commands (TX, diagnostic builds only)"
+    default n
+    help
+        Enables temporary ESP-NOW peer-swap/probe commands on USB Serial/JTAG
+        for protocol POC-7/POC-8 real-board characterization.
+        Never enable in production firmware.
+
+endmenu

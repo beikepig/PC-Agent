@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "src/tx_common.c"
+        "src/tx_bond.c"
+        "src/tx_link.c"
+        "src/tx_pair.c"
+        "src/tx_input.c"
+        "src/tx_audio.c"
+        "src/tx_power.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        agent_protocol
+)
